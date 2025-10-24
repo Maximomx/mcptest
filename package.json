@@ -1,0 +1,23 @@
+{
+  "name": "mcp-server-test",
+  "version": "1.0.0",
+  "description": "MCP Server connection and response validation test suite",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node dist/test-mcp-server.js",
+    "test:watch": "tsc && node --watch dist/test-mcp-server.js"
+  },
+  "keywords": ["mcp", "test", "oauth", "validation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
